@@ -1,6 +1,6 @@
 # Fantasy Rinken
 
-> Gratis, inofficiellt webbverktyg för Fantasy SHL (svenska hockeyligan SHL:s fantasyspel). Visar live-poäng per spelare, ligatabell, rivalernas lag och coachkort, byten och spelschema för kompisligor.
+> Gratis, inofficiellt statistik- och planeringsverktyg för hockey och Fantasy SHL (svenska hockeyligan SHL:s fantasyspel). Visar live-poäng per spelare, ligatabell, rivalernas lag och coachkort, byten och spelschema för kompisligor.
 
 Adress: https://fantasyrinken.se/
 
